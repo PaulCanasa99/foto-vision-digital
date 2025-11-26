@@ -66,7 +66,7 @@ foto-vision-digital/
 **Foto Vision Digital**
 - 📍 Calle Gral. Morán 102-B, Arequipa
 - 📱 +51 972 756 688
-- 📧 estudiovisioncenter2@gmail.com
+- 📧 fotovision.digital25@gmail.com
 
 ## 📄 Licencia
 
